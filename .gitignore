@@ -1,0 +1,8 @@
+# Release artifacts only — do not commit binaries manually.
+# CI from the private zen-sync-repo publishes installers here.
+
+*.msi
+*.exe
+*.deb
+*.AppImage
+*.dmg

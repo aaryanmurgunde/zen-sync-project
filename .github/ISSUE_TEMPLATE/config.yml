@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Bug report
+    url: https://github.com/aaryanmurgunde/zen-sync-project/issues/new?template=bug_report.yml
+    about: Report a bug in extension, agent, or sync
+  - name: Feature request
+    url: https://github.com/aaryanmurgunde/zen-sync-project/issues/new?template=feature_request.yml
+    about: Suggest a new feature or improvement
